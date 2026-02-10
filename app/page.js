@@ -9,7 +9,6 @@ import remarkRehype from "remark-rehype";
 import { unified } from "unified";
 import rehypePrettyCode from "rehype-pretty-code";
 import { transformerCopyButton } from "@rehype-pretty/transformers";
-import SplashCursor from "@/components/SplashCursor";
 import TextType from '@/components/ui/TextType';
 
 export default function MultiPurposeAI() {
@@ -66,7 +65,6 @@ export default function MultiPurposeAI() {
   };
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#05070E] via-[#070B14] to-[#05070E] text-white flex flex-col items-center p-6 font-[Inter]">
-      <SplashCursor />
       {/* Chat Messages */}
       {messages.length > 0 ? (
         <div className="flex-1 overflow-y-auto space-y-4 pr-1 w-full pt-20 md:p-20 custom-scrollbar mb-20">
